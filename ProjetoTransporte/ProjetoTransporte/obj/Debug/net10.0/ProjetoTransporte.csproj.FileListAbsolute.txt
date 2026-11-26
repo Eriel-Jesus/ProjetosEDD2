@@ -1,0 +1,16 @@
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\bin\Debug\net10.0\ProjetoTransporte.exe
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\bin\Debug\net10.0\ProjetoTransporte.deps.json
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\bin\Debug\net10.0\ProjetoTransporte.runtimeconfig.json
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\bin\Debug\net10.0\ProjetoTransporte.runtimeconfig.dev.json
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\bin\Debug\net10.0\ProjetoTransporte.dll
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\bin\Debug\net10.0\ProjetoTransporte.pdb
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\ProjetoTransporte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\ProjetoTransporte.AssemblyInfoInputs.cache
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\ProjetoTransporte.AssemblyInfo.cs
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\ProjetoTransporte.csproj.CoreCompileInputs.cache
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\ProjetoTransporte.dll
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\refint\ProjetoTransporte.dll
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\ProjetoTransporte.pdb
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\ProjetoTransporte.genruntimeconfig.cache
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\ref\ProjetoTransporte.dll
+C:\Users\Micro\source\repos\ProjetoTransporte\ProjetoTransporte\obj\Debug\net10.0\ProjetoT.E9D63BEA.Up2Date
