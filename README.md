@@ -56,7 +56,3 @@ Este repositório tem caráter acadêmico e educacional. Ele pode ser utilizado 
 ## Autor
 
 Eriel Jesus
-
-## Licença
-
-Este projeto é destinado ao uso educacional e de estudo.
