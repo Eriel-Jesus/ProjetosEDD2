@@ -1,47 +1,62 @@
 # ProjetosEDD2
 
-Este repositório reúne uma coleção de projetos desenvolvidos ao longo da disciplina de Estruturas de Dados e Desenvolvimento de Software, com foco em prática de programação, organização de código e aplicação de conceitos estudados em aula. Cada pasta representa um projeto individual, com objetivos específicos, estrutura de classes e soluções para problemas reais e acadêmicos.
+Este repositório reúne uma coleção de projetos desenvolvidos ao longo da disciplina de Estruturas de Dados e Desenvolvimento de Software. Os exemplos foram implementados em C# e exploram estruturas de dados, organização em classes, lógica de negócio, aplicações console e interfaces gráficas com Windows Forms.
 
 ## Projetos incluídos
 
 ### SistemaAgenda
-Sistema de agenda para gerenciamento de compromissos, contatos e organização pessoal. O objetivo principal é permitir o cadastro, consulta e manutenção de informações de forma simples e eficiente.
+Aplicação console para gerenciamento de uma agenda de contatos. Permite cadastrar, consultar, alterar e remover contatos, além de organizar telefones e datas por meio de classes específicas.
 
 ### SistemaAgendaWinForms
-Versão da agenda desenvolvida com Windows Forms, focada em uma interface desktop visual e interativa. Esse projeto demonstra a aplicação dos mesmos conceitos em uma abordagem com GUI para usuários finais.
+Versão da agenda com interface desktop desenvolvida em Windows Forms. O projeto utiliza os mesmos conceitos do sistema console, disponibilizando formulários para cadastro e manutenção visual dos contatos.
 
 ### SistemaBiblioteca
-Sistema de biblioteca para controlar livros, usuários e empréstimos. Ele visa facilitar a gestão do acervo, o registro de alunos ou clientes e o controle de devoluções e disponibilidade dos materiais.
+Sistema para controlar livros, exemplares e empréstimos em uma biblioteca. A implementação inclui o cadastro de obras e exemplares, consulta dos acervos e operações relacionadas à disponibilidade e devolução de materiais.
 
 ### SistemaRestaurante
-Sistema para gerenciamento de um restaurante, com foco em organização de pedidos, mesas, cardápio e atendimento. O projeto simula operações comuns de um ambiente gastronômico, como registro de clientes, controle de mesas e processamento de pedidos.
+Sistema console para gerenciamento básico de um restaurante. Permite trabalhar com pedidos, itens do cardápio e informações do estabelecimento, aplicando listas e classes para organizar o atendimento.
 
 ### ProjetoAtendimento
-Sistema de atendimento com foco na organização e controle de demandas, contatos e processos de suporte. O projeto representa uma aplicação prática para registrar atendimentos, acompanhar solicitações e manter registros de comunicação.
+Aplicação Windows Forms para simulação de atendimento por senhas e guichês. O projeto utiliza uma fila para gerar e distribuir senhas, além de uma coleção de guichês para organizar o fluxo de atendimento.
 
 ### Projeto Controle de Acessos
-Sistema voltado ao controle de acesso, com abordagem em gestão de usuários, permissões e autenticação/autorizações. O projeto busca aplicar conceitos de organização de dados e regras de acesso em um ambiente de administração.
+Sistema console voltado ao controle de usuários e permissões de acesso. Permite cadastrar ambientes e usuários, conceder ou revogar permissões, registrar entradas e saídas e persistir os dados em arquivos CSV.
 
-## Objetivo geral
-Os projetos presentes neste repositório foram criados para aplicar conceitos de programação, modelagem de dados, desenvolvimento de interfaces, lógica de negócios e resolução de problemas reais de forma prática e didática.
+### ProjetoTransporte
+Sistema console para gestão de transporte de passageiros em garagem. Inclui cadastro de veículos e garagens, distribuição inicial dos veículos, movimentação entre garagens com pilhas, registro de viagens e geração de relatório da jornada.
 
-## Competências trabalhadas
-- Estruturação de algoritmos e lógica de programação
-- Organização de classes e arquivos do projeto
-- Manipulação de dados em memória
-- Modelagem de sistemas simples e práticos
-- Desenvolvimento de interfaces gráficas com Windows Forms
-- Prática de CRUD e manutenção de registros
-- Aplicação de conceitos de controle de acesso e regras de negócio
+## Conceitos aplicados
+
+- Estruturas de dados como listas, filas e pilhas
+- Classes, propriedades e organização orientada a objetos
+- Operações de cadastro, consulta, alteração e remoção
+- Persistência simples de dados em arquivos CSV
+- Aplicações console e interfaces gráficas com Windows Forms
+- Modelagem de regras de negócio em projetos acadêmicos
+- Controle de disponibilidade, permissões e fluxo de registros
 
 ## Estrutura do repositório
-Cada pasta representa um projeto independente, com sua respectiva lógica e implementação. A organização foi pensada para facilitar a visualização, manutenção e estudo individual de cada solução.
+
+Cada pasta representa uma solução independente desenvolvida em C#:
+
+- `SistemaAgenda`: agenda em aplicação console
+- `SistemaAgendaWinForms`: agenda com interface gráfica
+- `SistemaBiblioteca`: controle de biblioteca
+- `SistemaRestaurante`: gestão básica de restaurante
+- `ProjetoAtendimento`: filas de senhas e guichês
+- `Projeto Controle de Acessos`: usuários, ambientes e permissões
+- `ProjetoTransporte`: veículos, garagens e viagens
+
+Os arquivos `.sln` ou `.slnx` permitem abrir cada solução no Visual Studio ou em uma IDE compatível com projetos .NET. Os projetos estão separados para facilitar o estudo, a execução individual e a comparação de soluções.
 
 ## Observação
-Este repositório tem caráter acadêmico e de estudo, sendo útil como material de referência para revisão de conceitos, comparação de abordagens e desenvolvimento de novas soluções.
+
+Este repositório tem caráter acadêmico e educacional. Ele pode ser utilizado como material de estudo, referência para exercícios e prática de estruturas de dados em C#.
 
 ## Autor
+
 Eriel Jesus
 
 ## Licença
+
 Este projeto é destinado ao uso educacional e de estudo.
